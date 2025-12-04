@@ -34,7 +34,7 @@
 <body>
     <h1>Welcome to Our Website</h1>
     <p>Please choose an option below:</p>
-    <button><a href="registration.html">Register</a></button>
-    <button><a href="login.html">Login</a><button>
+    <button><a href="registration.php">Register</a></button>
+    <button><a href="login.php">Login</a><button>
 </body>
 </html>
